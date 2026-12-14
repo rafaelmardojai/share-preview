@@ -8,22 +8,26 @@ msgstr ""
 "Project-Id-Version: share-preview\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2025-04-06 16:49-0500\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-15 06:43+0000\n"
+"Last-Translator: Mohdsyam “Ijam” Abubakar "
+"<muhammadsyamabubakar710@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Malay <https://hosted.weblate.org/projects/share-preview/"
+"share-preview/ms/>\n"
 "Language: ms\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 #: data/resources/ui/card.ui:33
 msgid "Card Error"
 msgstr ""
 
 #: data/resources/ui/data-dialog.ui:72
+#, fuzzy
 msgid "Metadata"
-msgstr ""
+msgstr "Metadata"
 
 #: data/resources/ui/data-dialog.ui:137 data/resources/ui/data-dialog.ui:195
 msgid "Nothing to Show"
